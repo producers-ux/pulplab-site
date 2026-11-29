@@ -3,11 +3,12 @@
 Static site for pulplab.com, hosted on GitHub Pages.
 
 ## Structure
-- `index.html` — homepage (Lab Report masthead + one line, no more)
-- `findings.html` — Findings page
-- `work.html` — The Work (case studies: Microsoft/AWH, EVERFORTH/Mayo)
-- `backissues.html` — Back Issues (archive THEN/NOW cards, links out to archive.pulplab.com)
-- `services.html` — Work with the desk
+- `index.html`: homepage, positioned as an AI-native creative agency
+- `work.html`: case study index
+- `work/*.html`: one page per case study (Ghost Town Ranch, Microsoft, LinkLive)
+- `services.html`: four practices, engagement models, FAQ
+- `lab-report.html`: Then/Now timeline, links out to archive.pulplab.com
+- `sitemap.xml`, `robots.txt`, `llms.txt`: search and AI-search discovery
 - `styles.css` — shared stylesheet across every page
 - `CNAME` — tells GitHub Pages this repo serves the custom domain pulplab.com
 
