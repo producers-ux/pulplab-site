@@ -457,3 +457,5 @@ em,i{font-style:normal;}
 @media (max-width:820px){.wordmark img{height:76px;width:76px;}}
 .wordmark img{height:60px;width:auto;margin-left:0;}
 @media (max-width:820px){.wordmark img{height:53px;}}
+.wordmark img{height:38px;width:auto;}
+@media (max-width:820px){.wordmark img{height:30px;}}
