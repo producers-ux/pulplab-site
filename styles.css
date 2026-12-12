@@ -226,7 +226,7 @@ footer{padding:44px 0 56px;}
 .svc li{font-family:var(--mono);font-size:13px;padding:9px 0;border-bottom:1px solid var(--rule);}
 .svc .proofline{font-family:var(--mono);font-size:12px;color:var(--kraft);margin-top:14px;}
 .svc .proofline a{color:var(--signal-deep);}
-.who{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.who{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 20px;}
 .who div{border-top:2px solid var(--ink);padding-top:14px;}
 .who h3{font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.2;margin:0 0 6px;}
 .who p{font-size:15px;color:var(--ink-soft);margin:0;}
@@ -459,3 +459,15 @@ em,i{font-style:normal;}
 @media (max-width:820px){.wordmark img{height:53px;}}
 .wordmark img{height:38px;width:auto;}
 @media (max-width:820px){.wordmark img{height:30px;}}
+
+/* Spaces: AI concept rendering gallery */
+.rx-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:8px 0 0;}
+.rx-gallery figure{margin:0;position:relative;background:var(--night);}
+.rx-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;}
+.rx-gallery figure::after{content:"AI concept rendering";position:absolute;left:10px;top:10px;background:rgba(0,0,0,.78);color:#fff;font-family:var(--mono);font-size:11px;letter-spacing:.04em;padding:5px 8px;}
+.rx-gallery figcaption{font-family:var(--mono);font-size:12px;padding:10px 0 0;color:var(--ink-soft);background:var(--paper,#fff);}
+.pipe{list-style:none;padding:0;margin:0;counter-reset:pipe;max-width:70ch;}
+.pipe li{counter-increment:pipe;padding:14px 0 14px 54px;border-bottom:1px solid var(--rule);position:relative;}
+.pipe li::before{content:counter(pipe,decimal-leading-zero);position:absolute;left:0;top:14px;font-family:var(--mono);font-size:13px;color:var(--signal);}
+.pipe li b{font-family:var(--serif);font-weight:500;font-size:20px;display:block;margin-bottom:2px;}
+@media (max-width:820px){.rx-gallery{grid-template-columns:1fr;}}
